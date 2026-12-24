@@ -5,7 +5,7 @@
 Um aplicativo Android para lembretes de rotina e acompanhamento diário do consumo de água, pensado para tablets e uso offline. Este repositório apresenta um estudo de caso do projeto, suas decisões técnicas e os cenários de validação documentados.
 
 <p align="center">
-  <img src="./assets/concept.png" width="100%" alt="Mockup ilustrativo com dados fictícios: painel de água, próximos lembretes e resposta a um alerta.">
+  <img src="./assets/concept.svg" width="100%" alt="Mockup ilustrativo com dados fictícios: painel de água, próximos lembretes e resposta a um alerta.">
 </p>
 
 > Ilustração de portfólio com dados fictícios, não uma captura de tela do aplicativo. O código original, os dados do aplicativo e os binários não estão incluídos.
